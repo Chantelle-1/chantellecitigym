@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities | Citi Gym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+<header class="site-header">
+
+    <h1 class="site-title">Citi Gym</h1>
+
+    <nav aria-label="Primary Navigation">
+        <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="activities.html" aria-current="page">Activities</a></li>
+            <li><a href="training.html">Training</a></li>
+            <li><a href="news.html">News & Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <button id="dark-toggle" class="theme-btn">
+        Dark Mode
+    </button>
+
+</header>
+
+<main class="container">
+
+    <section class="hero-section">
+
+        <img src="Gym.jpg"
+             alt="Gym Activities"
+             class="hero-image">
+
+        <h2>Activities</h2>
+
+        <p class="page-intro">
+            We offer a range of classes and training options suitable
+            for beginners and experienced gym users.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Filter Activities</h2>
+
+        <label for="activityFilter">
+            Choose Difficulty:
+        </label>
+
+        <select id="activityFilter">
+
+            <option value="all">All Activities</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+
+        </select>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Available Activities</h2>
+
+        <div class="grid">
+
+            <div class="card activity-card" data-level="advanced">
+
+                <h3>HIIT Classes</h3>
+
+                <p><strong>Duration:</strong> 45 Minutes</p>
+
+                <p><strong>Difficulty:</strong> Advanced</p>
+
+                <p><strong>Price:</strong> £8 Per Session</p>
+
+                <p>
+                    High intensity workouts designed to improve
+                    fitness and burn calories.
+                </p>
+
+            </div>
+
+            <div class="card activity-card" data-level="intermediate">
+
+                <h3>Indoor Cycling</h3>
+
+                <p><strong>Duration:</strong> 45 Minutes</p>
+
+                <p><strong>Difficulty:</strong> Intermediate</p>
+
+                <p><strong>Price:</strong> £7 Per Session</p>
+
+                <p>
+                    Improve stamina and cardiovascular fitness
+                    through instructor-led cycling classes.
+                </p>
+
+            </div>
+
+            <div class="card activity-card" data-level="intermediate">
+
+                <h3>Strength Training</h3>
+
+                <p><strong>Duration:</strong> 60 Minutes</p>
+
+                <p><strong>Difficulty:</strong> Intermediate</p>
+
+                <p><strong>Price:</strong> £8 Per Session</p>
+
+                <p>
+                    Develop strength and build muscle using
+                    a range of equipment and exercises.
+                </p>
+
+            </div>
+
+            <div class="card activity-card" data-level="beginner">
+
+                <h3>Yoga & Pilates</h3>
+
+                <p><strong>Duration:</strong> 60 Minutes</p>
+
+                <p><strong>Difficulty:</strong> Beginner</p>
+
+                <p><strong>Price:</strong> £6 Per Session</p>
+
+                <p>
+                    Improve flexibility, balance and wellbeing
+                    in a relaxed environment.
+                </p>
+
+            </div>
+
+            <div class="card activity-card" data-level="intermediate">
+
+                <h3>Functional Fitness</h3>
+
+                <p><strong>Duration:</strong> 45 Minutes</p>
+
+                <p><strong>Difficulty:</strong> Intermediate</p>
+
+                <p><strong>Price:</strong> £8 Per Session</p>
+
+                <p>
+                    Group training focused on everyday movement,
+                    fitness and strength.
+                </p>
+
+            </div>
+
+            <div class="card activity-card" data-level="beginner">
+
+                <h3>Weight & Cardio Training</h3>
+
+                <p><strong>Duration:</strong> Flexible</p>
+
+                <p><strong>Difficulty:</strong> Beginner</p>
+
+                <p><strong>Price:</strong> Included With Membership</p>
+
+                <p>
+                    Use our gym equipment at your own pace and
+                    follow your own workout programme.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <p>
+        <a href="#top">Back To Top</a>
+    </p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
